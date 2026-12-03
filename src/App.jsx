@@ -37,19 +37,35 @@ function App() {
     setCity(newCity);
   }
 
+  // Dynamic weather theme
+  let theme = 'default';
+
+  if (weather) {
+    const condition = weather.weather[0].main.toLowerCase();
+    const icon = weather.weather[0].icon;
+
+    theme = condition;
+
+    if (condition === 'clear' && icon.endsWith('n')) {
+      theme = 'night';
+    }
+  }
+
   return (
-    <div className="app">
-      <h1>Weather App</h1>
+    <div className={`weather-page ${theme}`}>
+      <div className="app">
+        <h1>Weather App</h1>
 
-      <SearchBar onSearch={handleSearch} />
+        <SearchBar onSearch={handleSearch} />
 
-      {loading && <p>Loading weather...</p>}
+        {loading && <p>Loading weather...</p>}
 
-      {error && <p className="error">{error}</p>}
+        {error && <p className="error">{error}</p>}
 
-      <WeatherCard weather={weather} />
+        <WeatherCard weather={weather} />
+      </div>
     </div>
   );
 }
 
-export default App;``
+export default App;
