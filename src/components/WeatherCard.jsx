@@ -25,6 +25,10 @@ function WeatherCard({ weather }) {
         <p>Wind speed: {weather.wind.speed} m/s</p>
         <p>Visibility: {weather.visibility / 1000} km</p>
         <p>Cloudiness: {weather.clouds.all}%</p>
+        <p>Wind direction: {weather.wind.deg}°</p>
+        <p>Latitude: {weather.coord.lat}</p>
+        <p>Longitude: {weather.coord.lon}</p>
+        <p>Condition: {weather.weather[0].main}</p>
       </div>
     </div>
   );
