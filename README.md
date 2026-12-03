@@ -1,16 +1,115 @@
-# React + Vite
+# COMP3123 Lab Test 2 - Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Description
 
-Currently, two official plugins are available:
+A React weather application that allows users to search for different cities and view current weather information using the OpenWeatherMap API. The background color changes based on the weather conditions.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
 
-## React Compiler
+- ReactJS
+- JavaScript (JSX)
+- Vite
+- CSS
+- Axios
+- RxJS
+- Lucide React
+- OpenWeatherMap API
+- Vercel
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- Search weather by city name
+- Current temperature in Celsius
+- Weather conditions and icons
+- Minimum and maximum temperatures
+- Humidity and pressure
+- Wind speed and direction
+- Visibility and cloud coverage
+- Latitude and longitude
+- Sunrise and sunset
+- Sea-level and ground-level pressure
+- Dynamic weather themes
+- Responsive layout
+- Error handling
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Installation and Setup
+
+1. Clone the repository:
+
+   git clone https://github.com/mii1na/101507439_comp3123_labtest2.git
+
+2. Open the project directory:
+
+   cd 101507439_comp3123_labtest2
+
+3. Install dependencies:
+
+   npm install
+
+4. Create a `.env.local` file and add your API key:
+
+   VITE_WEATHER_API_KEY=YOUR_API_KEY
+
+5. Run the application:
+
+   npm run dev
+
+## API Used
+
+OpenWeatherMap Current Weather API
+
+https://openweathermap.org/current
+
+Axios is used to fetch weather data, and RxJS is used to handle observable API responses.
+
+## Screenshots
+
+### Toronto Weather
+
+Displays current weather information for Toronto, Canada.
+
+![Toronto](screenshots/toronto.png)
+
+### Tehran Weather
+
+Displays current weather information for Tehran, Iran.
+
+![Tehran](screenshots/tehran.png)
+
+### Minab Weather
+
+Displays current weather information for Minab, Iran.
+
+![Minab](screenshots/minab.png)
+
+### Sydney Weather
+
+Displays current weather information for Sydney, Australia.
+
+![Sydney](screenshots/sydney.png)
+
+### Postman API Testing
+
+Shows the successful JSON response from the OpenWeatherMap API.
+
+![Postman](screenshots/postman.png)
+
+## Deployment
+
+The application is hosted on Vercel.
+
+Live Website:
+https://101507439-comp3123-labtest2.vercel.app/
+
+## GitHub Repository
+
+https://github.com/mii1na/101507439_comp3123_labtest2
+
+## Notes
+
+- Temperatures are displayed in Celsius.
+- Weather data is retrieved in real time.
+- Background colors change based on weather conditions.
+- Unavailable pressure values are displayed as N/A.
+- The local API key file is excluded from GitHub.
+- Vite environment variables are accessible in the deployed frontend.
