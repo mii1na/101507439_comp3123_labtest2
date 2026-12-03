@@ -88,6 +88,12 @@ Displays current weather information for Sydney, Australia.
 
 ![Sydney](screenshots/sydney.png)
 
+### Invalid City - Error Handling
+
+Displays an error message when the user searches for an invalid city.
+
+![Invalid City](screenshots/invalid-city.png)
+
 ### Postman API Testing
 
 Shows the successful JSON response from the OpenWeatherMap API.
